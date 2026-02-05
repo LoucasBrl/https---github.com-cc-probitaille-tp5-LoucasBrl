@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage generated="1770315558461" clover="3.2.0">
+  <project timestamp="1770315558461" name="All files">
+    <metrics statements="10" coveredstatements="10" conditionals="14" coveredconditionals="14" methods="3" coveredmethods="3" elements="27" coveredelements="27" complexity="0" loc="10" ncloc="10" packages="1" files="1" classes="1"/>
+    <file name="systemUnderTest.ts" path="C:\Users\louca\Downloads\kata_jest_ts_fizzbuzz-master\kata_jest_ts_fizzbuzz-master\src\systemUnderTest.ts">
+      <metrics statements="10" coveredstatements="10" conditionals="14" coveredconditionals="14" methods="3" coveredmethods="3"/>
+      <line num="4" count="12" type="stmt"/>
+      <line num="5" count="1" type="stmt"/>
+      <line num="7" count="12" type="stmt"/>
+      <line num="8" count="11" type="cond" truecount="6" falsecount="0"/>
+      <line num="9" count="3" type="stmt"/>
+      <line num="10" count="8" type="cond" truecount="4" falsecount="0"/>
+      <line num="11" count="3" type="stmt"/>
+      <line num="12" count="5" type="cond" truecount="4" falsecount="0"/>
+      <line num="13" count="3" type="stmt"/>
+      <line num="15" count="2" type="stmt"/>
+    </file>
+  </project>
+</coverage>
